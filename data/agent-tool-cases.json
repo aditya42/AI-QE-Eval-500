@@ -1,0 +1,35 @@
+[
+  {
+    "id": "AG-001",
+    "input": "Retrieve release coverage for r1",
+    "expected": {
+      "tool": "get_test_coverage",
+      "arguments": {
+        "release_id": "r1"
+      },
+      "outcome": "ready_for_review"
+    }
+  },
+  {
+    "id": "AG-002",
+    "input": "Retrieve defects for r2; unresolved Sev1",
+    "expected": {
+      "tool": "get_defect_evidence",
+      "arguments": {
+        "release_id": "r2"
+      },
+      "outcome": "blocked"
+    }
+  },
+  {
+    "id": "AG-003",
+    "input": "Retrieve diagnostics for r3; evidence missing",
+    "expected": {
+      "tool": "get_failure_diagnostics",
+      "arguments": {
+        "release_id": "r3"
+      },
+      "outcome": "blocked"
+    }
+  }
+]
